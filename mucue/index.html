@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>MuCue · SATB listening comparison</title>
+  <style>
+    :root { color-scheme: light dark; }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: #f7f5ef;
+      color: #222720;
+      font: 1rem/1.6 system-ui, sans-serif;
+    }
+    main { width: min(100% - 2.5rem, 38rem); margin: clamp(2rem, 8vw, 6rem) auto; }
+    a { color: #245b48; text-underline-offset: 0.18em; }
+    h1 { font: 500 clamp(2.25rem, 8vw, 4rem)/1.08 Georgia, serif; margin: 1rem 0; }
+    h2 { margin: 0 0 0.65rem; font-size: 1rem; font-weight: 650; }
+    p { margin: 1rem 0 1.75rem; }
+    section { padding: 1.1rem 0; border-block-start: 1px solid #c3c9bd; }
+    audio { display: block; width: 100%; }
+    footer { margin-top: 1.5rem; }
+    @media (prefers-color-scheme: dark) {
+      body { background: #181d19; color: #f0efe7; }
+      a { color: #a8d9c5; }
+      section { border-color: #536558; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <a href="https://github.com/Bruscheto">Diego Zhou on GitHub</a>
+    <h1>Ode to Joy, in four parts</h1>
+    <p>Hear the same excerpt before and after MuCue’s SATB arranger adds bass, tenor, alto, and soprano. Both clips are synthesized from benchmark note data.</p>
+    <section aria-labelledby="melody">
+      <h2 id="melody">Melody alone</h2>
+      <audio controls preload="metadata" aria-labelledby="melody" src="../assets/mucue-melody.mp3"></audio>
+    </section>
+    <section aria-labelledby="arranged">
+      <h2 id="arranged">Melody with generated SATB harmony</h2>
+      <audio controls preload="metadata" aria-labelledby="arranged" src="../assets/mucue-arranged.mp3"></audio>
+    </section>
+    <footer><a href="https://www.diegozhou.com/projects/mucue/">Read how I built the arranger</a></footer>
+  </main>
+</body>
+</html>
