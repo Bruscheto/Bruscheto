@@ -8,9 +8,9 @@ I’m a full-stack developer in New York. I build browser tools and web apps for
 
 I built a transcription studio for learning music by ear. Slow a recording down without changing its pitch, write what you hear on the staff, then use A/B playback to check your notes against the recording.
 
-[Try the four-bar example](https://phraselab.dev/transcribe?example=1) · [Project case study](https://www.diegozhou.com/projects/phrase-lab/)
+[Try the “Cry Me a River” lick in a minor ii–V–I](https://phraselab.dev/transcribe?example=1) · [Project case study](https://www.diegozhou.com/projects/phrase-lab/)
 
-[![Phrase Lab showing a four-bar waveform loop, its written score, and the A/B playback controls](assets/phrase-lab.webp)](https://phraselab.dev/transcribe?example=1)
+[![Phrase Lab showing the waveform loop, piano score, and A/B playback controls for the Cry Me a River lick in C minor](assets/phrase-lab-cry-me-a-river.webp)](https://phraselab.dev/transcribe?example=1)
 
 ## More projects
 
